@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--LINKS HOJAS DE ESTILO -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/styles.css">
+    <!--SCRIPTS BOOTSTRAP Y AXIOS -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <title>Examen Javascript</title>
+    
+</head>
+<body>
+    <input onclick="ejercicio2()" type="text" placeholder="Busca un producto aquí..." id="buscador" >
+
+    <!-- Botones para hacer los ejercicios: -->
+    <button onclick="peticionConReintento()">1. Cargar Productos</button>
+    <button onclick="ejercicio3()">3. Más Caro y Barato</button>
+    <button onclick="ejercicio4()">4. Cargar 2 Categorias</button>
+
+    <div id="mensaje"></div> <!-- Caja auxiliar para meter resultados / selects / inputs, etc... -->
+    <!-- Tabla Boostrap para mostrar búsquedas / resultados: -->
+
+    <table class="table" id="tabla">
+      <thead class="thead-dark">
+        <tr>
+          <th scope="col">Nº</th>
+          <th scope="col">Nombre</th>
+          <th scope="col">Precio</th>
+          <th scope="col">Imagen</th>
+        </tr>
+      </thead>
+      <tbody id="body">
+      </tbody>
+    </table>
+
+    <div id="resultado"></div> <!-- Caja auxiliar para meter resultados / selects / inputs, etc... -->
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>
